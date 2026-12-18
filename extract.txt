@@ -1,0 +1,12 @@
+Revenue extraction instructions
+
+1. Open the Revenue Observatory assessment chart.
+2. Select Week 1 and Week 2 using the week selector.
+3. Inspect each date from D01 through D12.
+4. Click each bar or corresponding date to reveal its exact revenue.
+5. Record the displayed whole-dollar integer.
+6. Map each value to its corresponding date code.
+7. Save all 12 values in report.json.
+8. Verify that all date codes are present and values are integers, not rounded axis estimates.
+
+The report values were transcribed from the exact values supplied by the assessment participant.
